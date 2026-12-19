@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Microban 30 cm Humanoid Robot with Dynamixel Servos — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "microban-humanoid-robot";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>Microban 30 cm Humanoid Robot with Dynamixel Servos</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-12-19</span><span>28 rows</span><a href="https://github.com/ToolKnox/hawkridge-microban-humanoid-robot">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>28</strong></div>
+      <div class="card"><span>Total quantity</span><strong>47</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-12-19</strong></div>
+    </div>
+    <section class="category"><h2>Servos <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×19</td><td><strong>ROBOTIS Dynamixel XL330-M288-T servo</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3zLN31T">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/PcYrGi">Amazon / Geniuslink</a></td><td>M288 version (not M077), with cable and screws. IDs 11-16, 21-26, 31-33, 41-43, 51.</td></tr></tbody></table></section><section class="category"><h2>Electronics <span>5 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Raspberry Pi Zero 2 WH (40-pin header soldered)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2QV7ncD?SearchText=Raspberry+Pi+Zero+2+WH">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Di7UOv">Amazon / Geniuslink</a></td><td>Pick the WH (pre-soldered header): the robot hat plugs onto the header with its female 2x20 socket.</td></tr>
+<tr><td class="qty">1</td><td><strong>microSD card, 32 GB, class 10 / A1</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3s8F5qd">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Jdtodz">Amazon / Geniuslink</a></td><td>Pick the 32 GB option. Holds the Microban SD image (16 GB minimum). Use a new card.</td></tr>
+<tr><td class="qty">1</td><td><strong>ROBOTIS U2D2 USB to Dynamixel adapter</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2z488od">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/rOmsd">Amazon / Geniuslink</a></td><td>Setup tool: sets the ID and baud rate of each servo once, from your PC with Dynamixel Wizard.</td></tr>
+<tr><td class="qty">1</td><td><strong>ROBOTIS U2D2 Power Hub Board</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3GeGrxf">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/NC5f">Amazon / Geniuslink</a></td><td>Setup tool: powers one servo at a time on the U2D2 bus during ID setup.</td></tr>
+<tr><td class="qty">1</td><td><strong>5 V 2 A power adapter, 5.5 x 2.1 mm plug</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3al3o73">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/F6sTpA0">Amazon / Geniuslink</a></td><td>Pick the US plug. Feeds the U2D2 Power Hub jack during servo setup (XL330 is rated 3.7-6 V).</td></tr></tbody></table></section><section class="category"><h2>Power <span>6 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×2</td><td><strong>18650 Li-ion cell, flat top, 20 A or more (VTC6 class)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3ijZFPR?SearchText=18650+battery+3000mAh+20A+flat+top">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/m6mLyU">Amazon / Geniuslink</a></td><td>Two matched new cells, same batch, unprotected flat or button top. Upstream uses Murata VTC6.</td></tr>
+<tr><td class="qty">1</td><td><strong>2 x 18650 battery holder, series, with leads</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4N0Wo0V">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/AxJq1f">Amazon / Geniuslink</a></td><td>Pick 2 slots in series, with leads (8.4 V full). Solder the BMS mid tap to the middle contact.</td></tr>
+<tr><td class="qty">1</td><td><strong>2S 7.4 V 18650 BMS protection board, 20 A, with balance</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3hwGPPJ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/zLNv">Amazon / Geniuslink</a></td><td>Pick the Balance version, 2S 20 A. Pads B-, BM (mid tap), B+. The 15 A software stop trips first.</td></tr>
+<tr><td class="qty">1</td><td><strong>USB-C 2S 8.4 V boost charger module (5 V in)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3elAjPX">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/F0ENLda">Amazon / Geniuslink</a></td><td>Pick 2S (8.4 V). Charges the pack from a USB-C phone charger. Pads BAT+, GND, VIN; in the trunk top.</td></tr>
+<tr><td class="qty">1</td><td><strong>XT30 connector pairs, male + female</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3XZt55b">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/DXWtFqh">Amazon / Geniuslink</a></td><td>Pick 5 pairs. One pair joins the battery module to the trunk top so the pack slides out.</td></tr>
+<tr><td class="qty">1</td><td><strong>Rocker switch KCD1, 2-pin on/off, 21 x 15 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4mgrIPj">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/P2NSu0Q">Amazon / Geniuslink</a></td><td>Pick KCD1 15 x 21 mm, 2-pin. File the 12 x 17.9 mm trunk-top slot until it snaps in.</td></tr></tbody></table></section><section class="category"><h2>Hardware <span>7 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>M2 x 6 mm self-tapping pan head screws for plastic</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3y06x3P">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/IZq3klZ">Amazon / Geniuslink</a></td><td>Pick M2 x 6 mm. 124 fix horns to parts; the 19 servo kits bring 114, so buy a pack of 100.</td></tr>
+<tr><td class="qty">1</td><td><strong>M2 x 8 mm self-tapping pan head screws for plastic</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4OeDeQ1">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/HYsODs">Amazon / Geniuslink</a></td><td>Pick M2 x 8 mm. 66 fix the servos to the parts (upstream prefers fresh 2.2 x 8 thread-formers).</td></tr>
+<tr><td class="qty">1</td><td><strong>M2.5 x 6 mm machine screws</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4nufVRr">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/xXE1k">Amazon / Geniuslink</a></td><td>Pick M2.5 x 6 mm. 18 hold the printed idle horns on the servos; pan or socket head both work.</td></tr>
+<tr><td class="qty">1</td><td><strong>Plastic flat washers (POM or nylon), 20 x 30 x 1 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3VuLwhB">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/jf2MwJ">Amazon / Geniuslink</a></td><td>Pick ID 20, OD 30, 1 mm. 4 plain bearings at hips and shoulders, on the steel shims.</td></tr>
+<tr><td class="qty">1</td><td><strong>Steel shim washers, 25 x 30 x 0.3 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c34HRy7T?SearchText=shim+washer+25x30x0.3mm+stainless">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/alPsie">Amazon / Geniuslink</a></td><td>8 used (ID 25, OD 30, 0.3 mm), two per plain bearing, under the POM washers.</td></tr>
+<tr><td class="qty">1</td><td><strong>JST EH 2.5 mm crimp terminals (SEH-001T-P0.6 type)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c39ISktX">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/M8nKfj">Amazon / Geniuslink</a></td><td>Pick the EH 2.5 mm crimp terminal option. Re-crimps servo cables in the reused EHR-3 housings.</td></tr>
+<tr><td class="qty">1</td><td><strong>JST EH 2.5 mm 4-pin housing (EHR-4 type)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2IGCkmp">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Mlci">Amazon / Geniuslink</a></td><td>Pick the 4P housing (Amazon kit: 2-10P). Hat power plug: GND in slot 1, VDD in slot 2.</td></tr></tbody></table></section><section class="category"><h2>Consumables <span>4 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>PLA filament, 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c38gbwyz">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/j3ouW">Amazon / Geniuslink</a></td><td>Pick 1.75 mm. Less than one roll for the whole robot. 0.12 mm layers, 15 % infill.</td></tr>
+<tr><td class="qty">1</td><td><strong>Silicone wire, 20 AWG, red and black</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c31MQXHj">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/7OmBj1">Amazon / Geniuslink</a></td><td>Pick 20 AWG, red and black. Short leads between XT30, charger and switch in the trunk top.</td></tr>
+<tr><td class="qty">1</td><td><strong>Heat shrink tubing assortment</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3Ad5lw9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/7UUdph">Amazon / Geniuslink</a></td><td>Insulates the soldered splitter cables and the power wiring.</td></tr>
+<tr><td class="qty">1</td><td><strong>Double-sided foam tape</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4pycebb">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/deR07R">Amazon / Geniuslink</a></td><td>Holds the BMS on the back of the battery holder.</td></tr></tbody></table></section><section class="category"><h2>Tools <span>5 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Soldering iron kit with stand</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4rg8arx">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/zlDtIT2">Amazon / Geniuslink</a></td><td>Pick the US plug. Splitter cables, the BMS mid tap and the trunk-top power wiring.</td></tr>
+<tr><td class="qty">1</td><td><strong>Crimping tool for JST EH / XH terminals</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3GgopBP">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/6DCUYs">Amazon / Geniuslink</a></td><td>Needs a die near 1.9 mm for the EH terminals; ratcheting type.</td></tr>
+<tr><td class="qty">1</td><td><strong>Digital multimeter</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c317lgMV">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/NqJnA6B">Amazon / Geniuslink</a></td><td>Checks cell and pack voltage and the polarity of the hat power lead before first power-on.</td></tr>
+<tr><td class="qty">1</td><td><strong>Precision screwdriver set (Phillips, Torx, hex)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c31Pa0mh">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/DHGYB">Amazon / Geniuslink</a></td><td>Small bits for the M2 self-tapping screws and the M2.5 idle-horn screws.</td></tr>
+<tr><td class="qty">1</td><td><strong>Mini hot glue gun with glue sticks</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4loz1N3">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/KbHVWDt">Amazon / Geniuslink</a></td><td>Pick the US plug. Insulates the BMS and trunk-top solder joints against short circuits.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-iris-esp32-universal-ir-remote/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=microban-humanoid-robot">IRis ESP32 Universal IR Remote with OLED - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-open-duck-mini-v2-bipedal-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=microban-humanoid-robot">Open Duck Mini v2 Bipedal Walking Robot</a></li><li><a href="https://toolknox.github.io/hawkridge-sawppy-mars-rover-rocker-bogie/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=microban-humanoid-robot">Sawppy Six-Wheel Mars Rover (Rocker-Bogie)</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p></footer>
+  </main>
+</body>
+</html>

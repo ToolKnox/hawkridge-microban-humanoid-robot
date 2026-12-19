@@ -165,6 +165,8 @@ Use the Onshape assembly linked from the upstream README as your 3D reference fo
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-microban-humanoid-robot/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=microban-humanoid-robot)
 - [Bill of Material (PDF)](docs/Microban%2030%20cm%20Humanoid%20Robot%20with%20Dynamixel%20Servos%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Microban%2030%20cm%20Humanoid%20Robot%20with%20Dynamixel%20Servos%20-%20Build%20Guide.pdf)
 
