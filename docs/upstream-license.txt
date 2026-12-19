@@ -1,0 +1,6 @@
+Microban by Marc Duclusaud: https://github.com/Rhoban/microban @ d0a128d180ecfce69eaaf31b295a0fce31280bfd
+  Hardware (cad/: STL, STEP): CC BY-NC-SA 4.0 - https://creativecommons.org/licenses/by-nc-sa/4.0/ (cad/LICENSE)
+  Software (all other folders): GPL-3.0 - https://www.gnu.org/licenses/gpl-3.0.html (root LICENSE, both full texts)
+  README: Hardware & Documentation CC BY-NC-SA 4.0; commercial use needs written permission from the author.
+RPI Robot HAT by Pollen Robotics: https://github.com/pollen-robotics/elec_RPI_Robot_HAT @ 74c56e26fbec7817a674986337ae7bb3b009a394 - Apache-2.0 (LICENSE)
+Full texts: source/upstream/microban/LICENSE, source/upstream/microban/cad/LICENSE, source/upstream/elec_RPI_Robot_HAT/LICENSE (kept in the mirror).

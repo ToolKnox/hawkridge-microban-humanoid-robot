@@ -1,0 +1,1244 @@
+{
+ "slug": "microban-humanoid-robot",
+ "repos": [
+  {
+   "name": "microban",
+   "repo": "Rhoban/microban",
+   "commit": "d0a128d180ecfce69eaaf31b295a0fce31280bfd",
+   "url": "https://github.com/Rhoban/microban/tree/d0a128d180ecfce69eaaf31b295a0fce31280bfd",
+   "mirror_dir": "source/upstream/microban",
+   "files": [
+    {
+     "path": ".gitignore",
+     "size": 46,
+     "git_blob_sha": "c179ad2df18534af2f5e726322f152da932bcc57",
+     "sha256": "ad083b27ae47146deec4fc2b1d5ef450f051692953501bf1b8d16310e2c9b48d"
+    },
+    {
+     "path": "CITATION.cff",
+     "size": 381,
+     "git_blob_sha": "c750d1e15e13bf904cc19cfe1dec3821e9cb559e",
+     "sha256": "e47b108a735f2bb49022db4eb6b15b874938f20ad31afe9d74d9795069690250"
+    },
+    {
+     "path": "LICENSE",
+     "size": 56954,
+     "git_blob_sha": "1e24797ef640bac3c966037db00b0e44ce466b4e",
+     "sha256": "f882cb4ee533a88e73fec57c75ddb63bdd204480e1dd5f663975e9d4c6751bf0"
+    },
+    {
+     "path": "Makefile",
+     "size": 1457,
+     "git_blob_sha": "2dd78ca104304e8ebaef2914dff2d0a04b305fba",
+     "sha256": "94ac56f5f4ae0ca6f55b0f9d49b39538f2224a7488e455f35a13c40381d47479"
+    },
+    {
+     "path": "README.md",
+     "size": 9024,
+     "git_blob_sha": "dcf4a127bc9f7c582f769d345cde959dc2c36a6f",
+     "sha256": "3801ab3f7a739d02440683931da316c129d083b65588adcab1786a817e801ec1"
+    },
+    {
+     "path": "cad/LICENSE",
+     "size": 880,
+     "git_blob_sha": "10c1a9718294a1c62e330887c0004123819d0e12",
+     "sha256": "1212f334c65178a0a095851cb19ded6547a76e15e080fccd639cfd9648bfc845"
+    },
+    {
+     "path": "cad/microban.step",
+     "size": 8445483,
+     "git_blob_sha": "95c00653385d643e8adae46ae9b4eb730233feda",
+     "sha256": "21895e4317c22166c9e7b7d4651412b5d40fc9db3d7259bc9639b4441efa3565"
+    },
+    {
+     "path": "cad/step/ankle_dbl_block.step",
+     "size": 63863,
+     "git_blob_sha": "8eee8844573f1087dd3b0ae47c7cab9d754abf8b",
+     "sha256": "a9a6896efcd38ac6d521598e12a78e02b714f993db32c1c2d32c34ecdff89cc1"
+    },
+    {
+     "path": "cad/step/arm_bearing_support.step",
+     "size": 13510,
+     "git_blob_sha": "5838f5be60f841f277b0e4d07490515326546f1a",
+     "sha256": "3b9e8ed245b1fe89247af54cb82762462e2bae454325253dee41ed3593a250a3"
+    },
+    {
+     "path": "cad/step/board_spacer.step",
+     "size": 5706,
+     "git_blob_sha": "ce3aa27ded3db59c72859d68c5cc677f63706282",
+     "sha256": "1c918af779654afda3aa8c3c6990f25e9d24fe4dbb92fb1e25489837ac963caf"
+    },
+    {
+     "path": "cad/step/chest.step",
+     "size": 205424,
+     "git_blob_sha": "d7597fef53839f3a5b32e23e8b66215922c15971",
+     "sha256": "6a3d1d2cb4fa8482c97eec0b2ccd1a19ef5c75db07e1f2f13ea0bf1fe1813329"
+    },
+    {
+     "path": "cad/step/femur_left.step",
+     "size": 134524,
+     "git_blob_sha": "5373bb52af41d452705cc555a630938276ff8bc2",
+     "sha256": "a230e5dafac51e172d8b12cd776d12084a5fb71d4c18114a46e5972a92286223"
+    },
+    {
+     "path": "cad/step/femur_right.step",
+     "size": 133623,
+     "git_blob_sha": "b425588723bc96a4e606d6f0b4054fcfa3a370ca",
+     "sha256": "be93450a8244da2c806b289e46f101e4c56eb8fb2e7130c9d86cdca065368d65"
+    },
+    {
+     "path": "cad/step/foot.step",
+     "size": 45211,
+     "git_blob_sha": "f7d26e0c3d33a58b938403bebc52f6cf472bef46",
+     "sha256": "6f252bdfe33294d685146315778f1560945def6f756d56002463a9a321fe4156"
+    },
+    {
+     "path": "cad/step/head.step",
+     "size": 111843,
+     "git_blob_sha": "caf1439bcef22e201a82ebaa94850429fac460ec",
+     "sha256": "9388c5fab9c211107173c22d4d12340fa34a292bb150f591ec8cfd586425e7a7"
+    },
+    {
+     "path": "cad/step/hip.step",
+     "size": 169723,
+     "git_blob_sha": "2ba858afc616784b1255089146e17d19a7698f89",
+     "sha256": "f1b184a9adb1ca30895510e2be85edb21a4b4c4b471c39ed7fa84fcdec1cfa52"
+    },
+    {
+     "path": "cad/step/hip_dbl_block_left.step",
+     "size": 87243,
+     "git_blob_sha": "d827f95482c5f4cb5fc5b76d6e5785cd02972ef7",
+     "sha256": "674ff407f9d0f7da7f3b84309b2925974a35eff132c1aca49b13b8497cd63a76"
+    },
+    {
+     "path": "cad/step/hip_dbl_block_right.step",
+     "size": 88173,
+     "git_blob_sha": "2f21012165db3e50f3325c84226f6a633466eb65",
+     "sha256": "f20eda5256591f9f8dad0a6a8567b221ba2296c264259112c89ded895976b26d"
+    },
+    {
+     "path": "cad/step/humerus.step",
+     "size": 45738,
+     "git_blob_sha": "dfa4b91c22c2e01a6afd3144a1dae2a8497f0537",
+     "sha256": "69ffaae5cefb5fb4e7030d9df5e8407e908804fd30a44f537a33069a3f57c049"
+    },
+    {
+     "path": "cad/step/idle_cap.step",
+     "size": 9949,
+     "git_blob_sha": "cb79b1b3bec66bcb78a2b48715cf8102be8b5cd8",
+     "sha256": "696708920f402f33cccfb0250656646367f8d5e818558027f7e3018f1a644a20"
+    },
+    {
+     "path": "cad/step/idle_horn.step",
+     "size": 17202,
+     "git_blob_sha": "1d15ba534759d125c730b68ce9ba743452488f3a",
+     "sha256": "b768f73d437ca6b532104bcb52c94ffe1cf4a36f051f1bdea6e5727bbf75b746"
+    },
+    {
+     "path": "cad/step/optional/transport_case_lower.step",
+     "size": 80490,
+     "git_blob_sha": "a74e7ffe141e98f9686fa9d2793843cefbad10eb",
+     "sha256": "b24efd106dd8491e37d54b21806d6ceef0350b048e0ffefb7edeb7f86cd89343"
+    },
+    {
+     "path": "cad/step/optional/transport_case_upper.step",
+     "size": 45603,
+     "git_blob_sha": "2258a27d58fb033deb944aff50bc9701887666e0",
+     "sha256": "486eae93f7b6590d6e6ab58c52a182d8cdfac1450df933fc06c5eb790636be70"
+    },
+    {
+     "path": "cad/step/pelvis.step",
+     "size": 162800,
+     "git_blob_sha": "53ba52dbbcf4df6ddc383c0e57c7e448bbdd6e76",
+     "sha256": "7afc9e4e63646ef89c08901f5e2419f171abaa1ee11969035e62d067e062ae5b"
+    },
+    {
+     "path": "cad/step/radius.step",
+     "size": 95970,
+     "git_blob_sha": "9ac97280f1581a94015547279239a1bd9f82af49",
+     "sha256": "1d11c8e58bca29b86ecb5f0bc75e18e186d71870388c35d4655b2c9289ea155a"
+    },
+    {
+     "path": "cad/step/shoulder.step",
+     "size": 81834,
+     "git_blob_sha": "dca478bebbe0e77d24cd4c11a19676005c35c94f",
+     "sha256": "22f435dc3b5e435a460f4cb8f0534934e6c01b55b50cd98924adff3bc7914e18"
+    },
+    {
+     "path": "cad/step/spacer.step",
+     "size": 19105,
+     "git_blob_sha": "3295d863e080e2733d38c62c0fe7cc8f1fbb519e",
+     "sha256": "ca63654ec6083a95a98a79ff05cffe4ed4057bf845655d27ffa93d5c1d48c645"
+    },
+    {
+     "path": "cad/step/tibia_left.step",
+     "size": 128889,
+     "git_blob_sha": "c178e3ad6d8227774032bfb61989c485a037ad71",
+     "sha256": "a519261781ebdbf06188d10322598cd3e56a27a8c6d98a9ab4d7411f23e6bc7d"
+    },
+    {
+     "path": "cad/step/tibia_right.step",
+     "size": 128591,
+     "git_blob_sha": "e3dcbfda88d501b792b1503dace4d063dbbd33d2",
+     "sha256": "afee9ab480ab594a5ce429cbe22865044d407fe0f39d4d73c2695c7b73b49ee8"
+    },
+    {
+     "path": "cad/step/trunk_top.step",
+     "size": 255166,
+     "git_blob_sha": "0ee6ca2db349c9252f02ac1ab1da9a1948aca501",
+     "sha256": "6a6747c8891f596153f1339df81b7e3319aab65bfe5c2c05b9d74a5f5b3d11d3"
+    },
+    {
+     "path": "cad/stl/ankle_dbl_block.stl",
+     "size": 400084,
+     "git_blob_sha": "688bee4ed771942ac03ebbf97143d886fccfc95d",
+     "sha256": "2d54cb42e2938a58825a4de4e674f8f2c85d7b192a810c2f812954ca7635edf2"
+    },
+    {
+     "path": "cad/stl/arm_bearing_support.stl",
+     "size": 109884,
+     "git_blob_sha": "511643b71c8be116c874e117803c1dc4951c6d0b",
+     "sha256": "3431863365f8b334b4106258b84da38b05fc6cc2acf9823786b95d04f4a517ec"
+    },
+    {
+     "path": "cad/stl/board_spacer.stl",
+     "size": 57684,
+     "git_blob_sha": "e0c7b3560a7e7e363d246e57667bb0a42d92de08",
+     "sha256": "a7bdff591d85282f8b5c0a2b32c6d440a60ce63371f87fcaab6a6d58cbcdcb83"
+    },
+    {
+     "path": "cad/stl/chest.stl",
+     "size": 864484,
+     "git_blob_sha": "68171bb9b4a1d5ac0990c7012a340e7b18a8d631",
+     "sha256": "849f847aa4875acf03cf9baac28cd774be1a0c0017ea4f58a2f1127ce4054062"
+    },
+    {
+     "path": "cad/stl/femur_left.stl",
+     "size": 1238484,
+     "git_blob_sha": "4f6bfc5380a2890c3c7c6b8ab179d9d713ebc12f",
+     "sha256": "1142dbb02d702d4b6f8080df04ed221ef5a500c54bf3c7ea5cdb4708ef6bfba0"
+    },
+    {
+     "path": "cad/stl/femur_right.stl",
+     "size": 1235284,
+     "git_blob_sha": "53b2e38d058df407fa8f6d62a04f139a0de9364b",
+     "sha256": "dbcfd269d88a8b08f1c8f77321594d7a5db816e0a0d74fb23a53ee4d44cb8e03"
+    },
+    {
+     "path": "cad/stl/foot.stl",
+     "size": 324484,
+     "git_blob_sha": "3f824bc73f351b2137ea3a4bd9c676642416e56d",
+     "sha256": "217858703bf52520f6a1023ce27c67a65509b986d806b8f5a39419edfc61c5b8"
+    },
+    {
+     "path": "cad/stl/head.stl",
+     "size": 1551184,
+     "git_blob_sha": "190bc43fe9da70ed32dcfa9b16aabc412f71392c",
+     "sha256": "2b73428178f8155572faf0d724893fb4a7eee9e4904aacb5428de7a19446ef12"
+    },
+    {
+     "path": "cad/stl/hip.stl",
+     "size": 3956684,
+     "git_blob_sha": "00e2081c6c60ac467cd1b256aaca2b0a1528010a",
+     "sha256": "058b46ed73005ebe61982fc08a4771eef46398b3a5edf57c3abaf424eacad25a"
+    },
+    {
+     "path": "cad/stl/hip_dbl_block_left.stl",
+     "size": 403484,
+     "git_blob_sha": "62e608a502ebd88d9ff888c2f0fe5f8ff5c0c539",
+     "sha256": "91afa705cfeb261a2eb578c4b20cdd34ca05013d39046e66dd41206e541f42fb"
+    },
+    {
+     "path": "cad/stl/hip_dbl_block_right.stl",
+     "size": 403684,
+     "git_blob_sha": "3cbdbab83fc8de8d13573c3d875936c72390a478",
+     "sha256": "b78f6644b02585f4669125499f068c35a7c535ecf0b84457cf786be160e51f94"
+    },
+    {
+     "path": "cad/stl/humerus.stl",
+     "size": 236684,
+     "git_blob_sha": "bb9f910e7d6ae73dbdccaf185f632b6464891b92",
+     "sha256": "5b3f72806dc1554aab46cc96db934f7ec931b65d3e273aed3922b5c73e832033"
+    },
+    {
+     "path": "cad/stl/idle_cap.stl",
+     "size": 403384,
+     "git_blob_sha": "7725014e82125d5fbaabc2193ac9a7545c0d0f28",
+     "sha256": "0a2ae16f7600565d2360460a3cd58616a21f3e3c813bfde9870a8f52771a9199"
+    },
+    {
+     "path": "cad/stl/idle_horn.stl",
+     "size": 836984,
+     "git_blob_sha": "cfa225c3195ca266b4ef0425020cbae3b4234b15",
+     "sha256": "809f7f5cff140c2887cdde203b6602a3973adcaf22f03c83537c6cd58a21806f"
+    },
+    {
+     "path": "cad/stl/optional/transport_case _upper.stl",
+     "size": 6284,
+     "git_blob_sha": "b67efe1424ab3033392340acd7914043265fb8be",
+     "sha256": "f7cadbfd26b71e1a26f7e50cdf38aec68b551de9ddd135b24990923b3eea498f"
+    },
+    {
+     "path": "cad/stl/optional/transport_case_lower.stl",
+     "size": 11484,
+     "git_blob_sha": "1673f73847cccb32089f8322f89a89bfe7d2aa0b",
+     "sha256": "502d383a47a15da75446bb80fa3a796b6d7210382aabc76fb20a172f046e54a1"
+    },
+    {
+     "path": "cad/stl/pelvis.stl",
+     "size": 570284,
+     "git_blob_sha": "2d297d82282315d9d7360660067fec59360397a5",
+     "sha256": "12cd936a5418299b4d628fbc74aa50f147db2ccf6a794849b9d13c777f605764"
+    },
+    {
+     "path": "cad/stl/radius.stl",
+     "size": 1699384,
+     "git_blob_sha": "7dfe5ff2e88f4bfb1fc87226eac6d7c65f93442e",
+     "sha256": "c7ad251632ee19d885f2318b5fd12d73bd52d865dc1d3fdc3553541c30657d75"
+    },
+    {
+     "path": "cad/stl/shoulder.stl",
+     "size": 619384,
+     "git_blob_sha": "bdca0a945438936d7028cef396a3f2dd751a1010",
+     "sha256": "0f784b86c0a52a75e65a7cfe44b0d48b79e63e0de170f2142beba76727caf4a5"
+    },
+    {
+     "path": "cad/stl/spacer.stl",
+     "size": 88084,
+     "git_blob_sha": "ec6399f7e99e50e37f77b717262f0d286d937385",
+     "sha256": "628a0b053df2f160282ca0827dd4a88ba69e2eb3e75078a6d08f5ed74a23e342"
+    },
+    {
+     "path": "cad/stl/tibia_left.stl",
+     "size": 780284,
+     "git_blob_sha": "a395e5c762a9d38dafd8e893aeb133733293614b",
+     "sha256": "fc69c3022572d6c97b895646664b74884a8c7323a9b7c75760489e9ba0fa2781"
+    },
+    {
+     "path": "cad/stl/tibia_right.stl",
+     "size": 779984,
+     "git_blob_sha": "f00028a0204633950a85e0fb316fa68907a120e9",
+     "sha256": "3c128f2429582f20c23c6cbf8ef2c2312f0644b01c16401cb97ea02151a60f43"
+    },
+    {
+     "path": "cad/stl/trunk_top.stl",
+     "size": 691484,
+     "git_blob_sha": "dbb9f4dac3dcf0a1a30b511da59103475413e4dd",
+     "sha256": "e43791f6738782c0e1cc570adae835c028fd40befaa66f52383dc418cb1fefa7"
+    },
+    {
+     "path": "docs/assembly.md",
+     "size": 14178,
+     "git_blob_sha": "76ccbea57baabbdcdac37caf5dfcef120a5664fc",
+     "sha256": "68dd9afb72c06c2af39e86ac93e4f9a1aa59e1bca22e577161a12c59b41f0448"
+    },
+    {
+     "path": "docs/bom.md",
+     "size": 13610,
+     "git_blob_sha": "75027888c6eb77a5934c25b9c60ace0e8123f06b",
+     "sha256": "670aec09d98f39033163272571eefb3416539046d652cc73fa4d23c14a76212b"
+    },
+    {
+     "path": "docs/deployment.md",
+     "size": 8943,
+     "git_blob_sha": "b484ff8f88f8ca5229cf0ffbe2048798c93b22e3",
+     "sha256": "80a20a939fc1e6d03da3559d1fe11c7c42d3b7e4cbde01dfdb5b5c3db0681323"
+    },
+    {
+     "path": "docs/dev/clone_sd.md",
+     "size": 3147,
+     "git_blob_sha": "603b5b21e7d4352b9988a0d9fe46c03c1ab095f4",
+     "sha256": "8304e4f6c6878eac891f71dfb2f90d7919f09bde6f29fd5ba010ef034ca6757a"
+    },
+    {
+     "path": "docs/dev/config.txt",
+     "size": 1505,
+     "git_blob_sha": "9d8366f883cc2ff232b3b62ec174c24c9aaaeadf",
+     "sha256": "570c1e228bd105755f49afdb162ec7fbb19200b30a266ceca593f459132e771b"
+    },
+    {
+     "path": "docs/dev/logs.md",
+     "size": 593,
+     "git_blob_sha": "57e38515ff1d1c6679bf309442911af32d4f9bb8",
+     "sha256": "37f676beb168fe04a1d90dfab8eccc3e1faa2c88e0e0ee6461a6270be4619cb0"
+    },
+    {
+     "path": "docs/dev/setup_rasp.md",
+     "size": 7789,
+     "git_blob_sha": "f60932e068a58249f49f2fd8a068d334a011047a",
+     "sha256": "8352c9533e9e347e568cb20963462fe2671b4bb92ca9f90982293055d29340aa"
+    },
+    {
+     "path": "docs/gamepad.md",
+     "size": 6316,
+     "git_blob_sha": "892df97d79e32143415e7c4e562ec5a47d86c89e",
+     "sha256": "1512df3c51130aa0122f0c1825dd56881fa19e1aaa3c209c7b1ba44a7a9215fe"
+    },
+    {
+     "path": "docs/printing.md",
+     "size": 6877,
+     "git_blob_sha": "aae5c63a5170df00d4e55853a8ae9030432a707f",
+     "sha256": "3f5e48be01a1bf7fa21325d8841e80ce794e0fc014008b81bfbf8277b4d18f58"
+    },
+    {
+     "path": "docs/usage.md",
+     "size": 5625,
+     "git_blob_sha": "a321af36a9f75c25fcaf3c65a00e73d0b74555f4",
+     "sha256": "1d71afee1de799db49e970d850b7ae201d6686a9f1319ea352da6fb51d631493"
+    },
+    {
+     "path": "pyproject.toml",
+     "size": 412,
+     "git_blob_sha": "1fd92a85ac435dbb112d80bdc0bff62efab326a4",
+     "sha256": "e00c35a6ee265a03a703bd09a6211f54f2ba67e022a7d5b7e7f6643c88bf6569"
+    },
+    {
+     "path": "src/agents/walk.onnx",
+     "size": 800059,
+     "git_blob_sha": "3f6735dfe4a98b3f6c60b890d4f45c714569616f",
+     "sha256": "e016ba7693a4c768e91625167244a08cee1667f188472d51ebdb6024bccfea7b"
+    },
+    {
+     "path": "src/constants.py",
+     "size": 5286,
+     "git_blob_sha": "3abab337867190fd049a550007dc81ba1dfb7fe9",
+     "sha256": "46d56b50bacd4ab23c1e218461a43e00faa25df0f2eef834443f05f12cdd07a8"
+    },
+    {
+     "path": "src/controller.py",
+     "size": 1361,
+     "git_blob_sha": "8e6f0a0a7c27f6711ab84d9b8df6818a02bff858",
+     "sha256": "07fd0c2c0535cf00fdb3954d53b1e36180402bb125758bda69a986678aff57b6"
+    },
+    {
+     "path": "src/debug/plot_head_log.py",
+     "size": 1269,
+     "git_blob_sha": "62191d40a105b2b01d8656acb90cbefd38c14b8b",
+     "sha256": "3607c08e8d5d390b5d108f1fb3c486682f348cc13506b17808ac4d38d3763455"
+    },
+    {
+     "path": "src/debug/plot_squat_log.py",
+     "size": 1647,
+     "git_blob_sha": "2f239e3b7c7026405328f97f2bca8a592573d1d1",
+     "sha256": "5bad4ab5c51a9889d6354f5ef3ee1699398fa9c3c3c36c83db164f4e0b3c9909"
+    },
+    {
+     "path": "src/debug/plot_walk_log.py",
+     "size": 967,
+     "git_blob_sha": "8c367aa92f33025a389d68e9926a34c1ff2e5c5c",
+     "sha256": "ace9f1ea021d1aec9c4245c33a837b2c27f64f5aa9211a49875c153d832a68d9"
+    },
+    {
+     "path": "src/gamepad_daemon.py",
+     "size": 6939,
+     "git_blob_sha": "e175ceba111dfb7b142279c216010e585f3ed1ef",
+     "sha256": "93d4983e7d6631a9673f181653abd6b964a68ade30594b3ae276155ade7f7d20"
+    },
+    {
+     "path": "src/imu.py",
+     "size": 2076,
+     "git_blob_sha": "a4e480db7f5b42daf37c9870db8017a44a0d8202",
+     "sha256": "653c3acbd386ecc0e5e58eca343a57041956edf75a6cc812599b516addc4fdcf"
+    },
+    {
+     "path": "src/imu_reader.py",
+     "size": 6039,
+     "git_blob_sha": "2d79678cb5af29cdb0de3a39a2d7b1e3e2ac15ec",
+     "sha256": "69f82911920e186345be13664b3cf52c2de8f05f13f4cd9ce09cccb0fb4eefc3"
+    },
+    {
+     "path": "src/input/__init__.py",
+     "size": 77,
+     "git_blob_sha": "285ee95c8f13cf10c332a670d5f715a704d6c252",
+     "sha256": "3110b923eb8b51107d59137a24f1ad98662e167eb78d9e0422b395c722bfa108"
+    },
+    {
+     "path": "src/input/gamepad_input.py",
+     "size": 9078,
+     "git_blob_sha": "dedac06278c17e83e3f97e69d819437c212026a4",
+     "sha256": "7e77fa1dcf1e20a0b53c98b632c961c7bda7fcb393d710484dae5762fa152e22"
+    },
+    {
+     "path": "src/input/input_source.py",
+     "size": 1833,
+     "git_blob_sha": "bdbc088cffe6665908f039a73ccf107a7c106ea5",
+     "sha256": "54b6f823bb92484f4c20a2cb877294ff48c3a6bd27cf16ff8e4429310a68f8be"
+    },
+    {
+     "path": "src/input/keyboard_input.py",
+     "size": 5251,
+     "git_blob_sha": "3fad0bd430ca5919e01744ade1d97862e28828e0",
+     "sha256": "fc09d4ea0aee8f30b046fedfa4da743a9890e556af0623f2615858a1feab2d0a"
+    },
+    {
+     "path": "src/main.py",
+     "size": 4120,
+     "git_blob_sha": "1e8301b4a9fbc5f17484a699eba8a858d1a39030",
+     "sha256": "e394fd67f02fe584981997bd2c705c94085515a5cbdafd3fc42f7e159dc36c1a"
+    },
+    {
+     "path": "src/model/mjcf/assets/ankle_dbl_block__configuration_right.part",
+     "size": 418,
+     "git_blob_sha": "e585bfcd55d9e02c57c04e716a64a6d37a8ce162",
+     "sha256": "af2accc4f02c7e31cf54aa07309fcb321a44127c736a1b14ce4aa9f1d1c88ddf"
+    },
+    {
+     "path": "src/model/mjcf/assets/ankle_dbl_block__configuration_right.scad",
+     "size": 279,
+     "git_blob_sha": "49f044c06ee92ff046026d0428bf2010fa77c339",
+     "sha256": "124fe0874282b799bce1a66cc108214bf850d727b52376079f40400d63672713"
+    },
+    {
+     "path": "src/model/mjcf/assets/ankle_dbl_block__configuration_right.stl",
+     "size": 203084,
+     "git_blob_sha": "3f7ad0aca4ad94ac66a5c261e5c5db0cc095c7eb",
+     "sha256": "7fe7356ac4d07fe93040be68af210d55ab6a0dcdfa4d9882768b8feff7e2a905"
+    },
+    {
+     "path": "src/model/mjcf/assets/arm_bearing_support__configuration_right.part",
+     "size": 422,
+     "git_blob_sha": "5471f9821ce03020ebca826e47f3f20d701fe4d9",
+     "sha256": "70beae585eca09ed64d4ad553c73630b3c74ce062ca7ba6b214ed5ca645f4537"
+    },
+    {
+     "path": "src/model/mjcf/assets/arm_bearing_support__configuration_right.stl",
+     "size": 55284,
+     "git_blob_sha": "f8167359ab22f9f783a10debffd1fd6965ce02ca",
+     "sha256": "75b936438bdb6b62736d6b7b10b46ce877d4370727faceae027b1141abca68c0"
+    },
+    {
+     "path": "src/model/mjcf/assets/battery.part",
+     "size": 373,
+     "git_blob_sha": "643a830b7d52297f1bfcd7ddcc0f2e26bdc32245",
+     "sha256": "966c1ffed8d60d40a1d5b6709c75580be8dee632a4ab17da36c2ee55ea42478b"
+    },
+    {
+     "path": "src/model/mjcf/assets/battery.stl",
+     "size": 684,
+     "git_blob_sha": "4ae4fc9442fe754db097937039b476d703cf7ae1",
+     "sha256": "46bfa2a22ba14628af86fd82f412b9e6ac7c2934171872b2851f6acffdef7d11"
+    },
+    {
+     "path": "src/model/mjcf/assets/bts2_m2_6x8.part",
+     "size": 377,
+     "git_blob_sha": "269ea013aeefb89fd4221ad04ba0eb4d9186353c",
+     "sha256": "e5f8b876aa422ae2545da4a5906d0709ec5a6675adf3169d32d0a1b61bf6ee8b"
+    },
+    {
+     "path": "src/model/mjcf/assets/bts2_m2_6x8.stl",
+     "size": 269584,
+     "git_blob_sha": "c806bfd2bf1dc8df5798973edecdb76633d789b6",
+     "sha256": "93816c7bc9f389e788c7c96f15be96efc7f6ae64c60232d312c04e316bfec940"
+    },
+    {
+     "path": "src/model/mjcf/assets/chest__configuration_right.part",
+     "size": 408,
+     "git_blob_sha": "3b94680e2199a877154ca5f1503f4149e03147a3",
+     "sha256": "ef3c78b497e5b7547db4fd24a68e157064a2acace3ca97fa6fe01914087e08e7"
+    },
+    {
+     "path": "src/model/mjcf/assets/chest__configuration_right.stl",
+     "size": 444684,
+     "git_blob_sha": "9b95f64515b10de5cb72a29970a7ecb681ff220f",
+     "sha256": "d9a6cd9b153ef75913aad9a16461e947499e583a02275c10407aea5c2e3f309e"
+    },
+    {
+     "path": "src/model/mjcf/assets/dc15_a01_horn_idle2_dummy.part",
+     "size": 391,
+     "git_blob_sha": "f36fa74aa093de2ed533ff518d6a50cc46d1996d",
+     "sha256": "dc908264bf6ce4acb651f2e53466f699f80249354e4d40d4c1ea94e9161eea1a"
+    },
+    {
+     "path": "src/model/mjcf/assets/dc15_a01_horn_idle2_dummy.stl",
+     "size": 282584,
+     "git_blob_sha": "5c4b9ae7ebb27a6ce6134874205c5de04c173356",
+     "sha256": "40455b774c89c23a68b34056e6cc0587b4c23ea2ecfac4e5b4b713d1b2e23ce9"
+    },
+    {
+     "path": "src/model/mjcf/assets/dc15_a01_idle_cap_dummy.part",
+     "size": 389,
+     "git_blob_sha": "5c5dda44e8bbd3dd81d5a66d339c6ffe4fed1f31",
+     "sha256": "5bf4644f609cc9850de4eb9c825cb174bc6efdcb0ebfbe1a8cf2a1e739fb2251"
+    },
+    {
+     "path": "src/model/mjcf/assets/dc15_a01_idle_cap_dummy.stl",
+     "size": 201784,
+     "git_blob_sha": "1c2d7d6260aa3a469ba9ebf2ab069f4bbea7173b",
+     "sha256": "b5a94e1d09efe5c0b754fcfd7dfc3bbb3c8e48ba531659f1c27dec6e9b15108b"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_left.part",
+     "size": 406,
+     "git_blob_sha": "8cd731eff471a9465285914008d94160f5b5a096",
+     "sha256": "1d0eaa5bf9c2c518390768e731bc3562b549f2dddbcccd37ef3ac141ec22537f"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_left.scad",
+     "size": 467,
+     "git_blob_sha": "e791bf40d0ccdbf7602f55425e579f42e060002d",
+     "sha256": "d96becc726473679a83e2660ebf883c4ab981f5c9359b05ee07c3f442eaa77f8"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_left.stl",
+     "size": 629884,
+     "git_blob_sha": "b2bb2d5ae49e9db6dca878b9785a6f040c4484f6",
+     "sha256": "3a06675c2b266d2ba2c760e0b6211edd8f628eb69563a8df47d3f5edc8f2f432"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_right.part",
+     "size": 408,
+     "git_blob_sha": "1b05bef315ff522a933fbe70c1f3a0a901d92f7a",
+     "sha256": "af4fd10c567c5184512ce72a0d5123969976a3acf5696042d0a522575a55db30"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_right.scad",
+     "size": 462,
+     "git_blob_sha": "aca18a0a25de7b71a090f5f36b867414154dd503",
+     "sha256": "fc14b3b9ffbff6b26eab35c35cafd001df687ba85c1382261f561028e4f9b85f"
+    },
+    {
+     "path": "src/model/mjcf/assets/femur__configuration_right.stl",
+     "size": 628384,
+     "git_blob_sha": "abdf183634444a0360f2c9632e62630ebb3b1c78",
+     "sha256": "5ebf1d61d9e2f00f1ab5de8596965e16098e9253efe019e254d72b6b75dfe617"
+    },
+    {
+     "path": "src/model/mjcf/assets/foot__configuration_right.part",
+     "size": 407,
+     "git_blob_sha": "8613fe97ef2f2bcd9c12cfa8c72d98225f9e31f6",
+     "sha256": "cceadfe937840ff8449236796066600350fe69bde17fd1c7b48463ccf77b8ba2"
+    },
+    {
+     "path": "src/model/mjcf/assets/foot__configuration_right.scad",
+     "size": 702,
+     "git_blob_sha": "d5321038ea88eb7c3cb0aeebb8b9f5ef7a24f637",
+     "sha256": "e8ea42ce3b3a2f5da182f45e4b53f5da8cf2339ace4567e56c76bda8d2bae277"
+    },
+    {
+     "path": "src/model/mjcf/assets/foot__configuration_right.stl",
+     "size": 166084,
+     "git_blob_sha": "0f9e5fa403624a82450f92e7c5e1009b8de8b8cd",
+     "sha256": "e157450cd49fddd719db849e2e5494533b823a01c7443142fea7fb10eb56c4cb"
+    },
+    {
+     "path": "src/model/mjcf/assets/head__configuration_right.part",
+     "size": 407,
+     "git_blob_sha": "3b20afaf194a89331562b8559897008c31d6d66f",
+     "sha256": "34eed368fe1880a457f2c176c648196132887c93c32a2da34ad450d1b92a47b2"
+    },
+    {
+     "path": "src/model/mjcf/assets/head__configuration_right.stl",
+     "size": 497084,
+     "git_blob_sha": "b0dc805749ebd217a22eef363e1bb25202d7af85",
+     "sha256": "44499a31f1c8c9a85433bbfd7ce12859eb1e841c632afde7c8e6eb8e2a259cfc"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip__configuration_right.part",
+     "size": 406,
+     "git_blob_sha": "3fe0406bc3b9b86c18decac5e35b9ef4f8f583c4",
+     "sha256": "0ce3308f8b951a66d3e788563cd3de0017d475425f4ed3fd1469f3ea8a485fce"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip__configuration_right.stl",
+     "size": 1048584,
+     "git_blob_sha": "426291d2704f57fbe9838621a0ffc0f47555a6b9",
+     "sha256": "6ad9a9afe37826f11ab041fb02853c1e90e6d1ae0cdd0158a48bf6e13d496277"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_left.part",
+     "size": 414,
+     "git_blob_sha": "87d0110c14b35ffdbbe988ff2a5bb73ccc38ce02",
+     "sha256": "59b3f9d37bd58be6d6329889f09a68ab6c7926654b38f432165044fc3b46f0c9"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_left.scad",
+     "size": 271,
+     "git_blob_sha": "f3972884d2033e3896efd80709ca9967c1fd8774",
+     "sha256": "7edf701e282cf82713d5228a5cf983ab87e0838929f082a69bc91f2575451f74"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_left.stl",
+     "size": 206684,
+     "git_blob_sha": "2d90543798fea4c476dcc8605d284c03a13ffb65",
+     "sha256": "f70a7b8dfb4dd6d05233f102457db085b38150e460fc59a1a2bb8bab11df9a18"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_right.part",
+     "size": 416,
+     "git_blob_sha": "1e8383340bbf3e72b4eb6f6ef00ea8e1e380e7db",
+     "sha256": "0c3635d6d1938675eb060a88c4fd2ddbdc6a689d6f9c20b7f7dfad0172d11380"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_right.scad",
+     "size": 271,
+     "git_blob_sha": "e3a3c1cffcd599ef51e3f3224e964df8e85a9637",
+     "sha256": "abf2c0b967ad30329cb5f77edb0faa5dfb982efd7016bc837c9025755d800357"
+    },
+    {
+     "path": "src/model/mjcf/assets/hip_dbl_block__configuration_right.stl",
+     "size": 206684,
+     "git_blob_sha": "bad0c642c35d2daccc6f71c6a232528d881fac88",
+     "sha256": "219aea2aa6a786bd4d181a2324c5e101c2ce29b3b6f0078579f85f49a8145d7d"
+    },
+    {
+     "path": "src/model/mjcf/assets/humerus.part",
+     "size": 374,
+     "git_blob_sha": "d9b4e2a710a160dda812af33ad4c3bec468a1b27",
+     "sha256": "173ea50bcd2ab37ef0d16ec4f9f17547163aced75f5f009a6319d15079a22612"
+    },
+    {
+     "path": "src/model/mjcf/assets/humerus.stl",
+     "size": 121484,
+     "git_blob_sha": "a4366d6d1870af98bb40636fd84a378c065055f2",
+     "sha256": "b614448aec0afb1ff6a1a41bd7900ddeb43d0fe98b2a6cd8994b0a8efe9f29b9"
+    },
+    {
+     "path": "src/model/mjcf/assets/pelvis__configuration_right.part",
+     "size": 409,
+     "git_blob_sha": "22105b4dd290e62e7b665ad41cfacd066d340af1",
+     "sha256": "79142eb5488e7c50888f0e6204796d8790e9a38f18b2f4f7f9b3b3e65f22d377"
+    },
+    {
+     "path": "src/model/mjcf/assets/pelvis__configuration_right.scad",
+     "size": 338,
+     "git_blob_sha": "f4d73d02f0c5b762354ee5fffbe936527989b4fa",
+     "sha256": "0c2e2c2e2007e66019666b43072d986e6240e37b379a738d3d0a04396f243616"
+    },
+    {
+     "path": "src/model/mjcf/assets/pelvis__configuration_right.stl",
+     "size": 296484,
+     "git_blob_sha": "9edef54928792614bfe4ed4ec99d61f6744434c9",
+     "sha256": "0d8e1fa5ffc4e03c7ece6b5741813f6d35e7f8941e67fff12cf800f5625289a5"
+    },
+    {
+     "path": "src/model/mjcf/assets/radius.part",
+     "size": 373,
+     "git_blob_sha": "9b051a9a276a3f142aab954cb4134990c7029678",
+     "sha256": "ab99bf996dbf28396b5bf697c2fe81f33e0dd050f839b83af05388cb82a649f2"
+    },
+    {
+     "path": "src/model/mjcf/assets/radius.scad",
+     "size": 355,
+     "git_blob_sha": "6d37e694a8c85ed2001f8701d84143c977e55833",
+     "sha256": "5ec2e94f5e6bdf3d051f1fbcf2460c7286e159df8e7af7f3bb9435748f6e8a07"
+    },
+    {
+     "path": "src/model/mjcf/assets/radius.stl",
+     "size": 529984,
+     "git_blob_sha": "a6930c1d14ef3946801d9f4a3841d25b8de37877",
+     "sha256": "fde50ad5c63a5bb2a35fcf950d24f34731a4cbdae04ad6e74d36477b3d56addf"
+    },
+    {
+     "path": "src/model/mjcf/assets/shoulder.part",
+     "size": 375,
+     "git_blob_sha": "fc5bd7012f1ea54c29ada4327e24d0a79106723b",
+     "sha256": "68cd254aaee30400808b97b510c9c577721ea81d2d93f93ccb2967209566fb36"
+    },
+    {
+     "path": "src/model/mjcf/assets/shoulder.stl",
+     "size": 315184,
+     "git_blob_sha": "91bb80a9f4c8627e2df17481074ab42235dde4d2",
+     "sha256": "e71d55164ab9fd127fdae44669a951d9b1ac239f3c62e6bfdd266d418525c5bd"
+    },
+    {
+     "path": "src/model/mjcf/assets/spacer__configuration_right.part",
+     "size": 409,
+     "git_blob_sha": "0faad95771f42fd8e51d974d5cac73c0ba8967fa",
+     "sha256": "c51589895db0f21cca7d0a7b1de55f7b92f6040881b41581db8e7c24585ded9b"
+    },
+    {
+     "path": "src/model/mjcf/assets/spacer__configuration_right.stl",
+     "size": 44884,
+     "git_blob_sha": "851f9063228c87b0998436e313468f448f285b32",
+     "sha256": "001b2d16c008b50570a6deabf6e66aa6ee8736655eab1376d87bbc60e8db2813"
+    },
+    {
+     "path": "src/model/mjcf/assets/switch.part",
+     "size": 372,
+     "git_blob_sha": "197913a437d0c593903704f0c059b9a94b889e8e",
+     "sha256": "cba7fcb24ff08f6b5575a60f69bdecafdf472c912f6cb87994d92d10fea358a7"
+    },
+    {
+     "path": "src/model/mjcf/assets/switch.stl",
+     "size": 2084,
+     "git_blob_sha": "5fdf5f8f344983b3177f337f9dcdf49828df8b9f",
+     "sha256": "2908d7222f24c93f639e4e546f76f3b2cea08de983da6c643b926a3f97177e38"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_left.part",
+     "size": 406,
+     "git_blob_sha": "69ffa81da9e4f7be8a466c903f2c4a13bc6fd735",
+     "sha256": "f7a91557e485d89fa7b3aa4f0f230a5a7017c8b33699822e86798002e9fb3736"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_left.scad",
+     "size": 542,
+     "git_blob_sha": "04a09666d5fbf235f95ca413aa783560b9d4a9b1",
+     "sha256": "07eda46d98a80c81589c2ad7d91aa0c5b26c44ebed4837106c6635dca9fc1107"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_left.stl",
+     "size": 399284,
+     "git_blob_sha": "44eb446adfb22f1d7a178a6cfb4173f7a61b1252",
+     "sha256": "62c50f2c718ede723f9db50c97825c4655edc4986feadb558c976f5d30eb15dc"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_right.part",
+     "size": 408,
+     "git_blob_sha": "375014741f73ced25b1146446d40f112fdc0d15f",
+     "sha256": "b2d9820956b8b204115c1107ba40e1807521e197cbe43904e03257eff2a04938"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_right.scad",
+     "size": 534,
+     "git_blob_sha": "246e16c8dc47ef6f152b73eac34950c12fdc11fc",
+     "sha256": "c4fb57c04346d3a253c6c7807b03a42934608695482eb2a68421e739c57bfeac"
+    },
+    {
+     "path": "src/model/mjcf/assets/tibia__configuration_right.stl",
+     "size": 398984,
+     "git_blob_sha": "ddd1c8b69b83e6d7d0c630f4fe657dfe7f1fe2bd",
+     "sha256": "88f47086845e52bf1334b4f74ea086dc647c3f738b23d502f86b3bbf6fa43251"
+    },
+    {
+     "path": "src/model/mjcf/assets/trunk_top__configuration_right.part",
+     "size": 412,
+     "git_blob_sha": "2ef0a450c886a1f2f044a473cc694bd9d27a8529",
+     "sha256": "eb4b18d7dc5f01a35c8e072d5cfec371f04afde8f5bc6e221461751d1961c8c0"
+    },
+    {
+     "path": "src/model/mjcf/assets/trunk_top__configuration_right.stl",
+     "size": 365884,
+     "git_blob_sha": "9708077a0d628fe255c942b92755c2e13be9fc03",
+     "sha256": "f1fc9c48cb2a241084048cdd439fa6edccb409281f0c1f585f143f16b4aa98c0"
+    },
+    {
+     "path": "src/model/mjcf/assets/xl330.part",
+     "size": 371,
+     "git_blob_sha": "835f0845e0d134d8e8487e6712d7e51c630d1d40",
+     "sha256": "5fc1664bbd335dc2f2292ccf740b4689da110d6409d84cceed68ffa1b87cd301"
+    },
+    {
+     "path": "src/model/mjcf/assets/xl330.stl",
+     "size": 674484,
+     "git_blob_sha": "304e10943c167bf3bfc1418915597d56a1f52add",
+     "sha256": "0aca2dcb9f30e0bb7c435cc74f115cce7314b51851bc57e103397108bdaeab35"
+    },
+    {
+     "path": "src/model/mjcf/assets/xl330_without_horn.part",
+     "size": 384,
+     "git_blob_sha": "a8b9d34a42d6b1308bb9bed0ff00a0d5b0c2a921",
+     "sha256": "2a19b04fce1d91a99f19cbe71e6c016e993ea46cd364fb3656db68fdbf75b4c0"
+    },
+    {
+     "path": "src/model/mjcf/assets/xl330_without_horn.stl",
+     "size": 535584,
+     "git_blob_sha": "9955acaa7bf69a9428facacb5bffe667329ea11b",
+     "sha256": "7b83cfc45390aea5852464ba4194b2c75ac9a1976039db7f7fa8830d48860947"
+    },
+    {
+     "path": "src/model/mjcf/robot.xml",
+     "size": 46845,
+     "git_blob_sha": "034192a1f24751746e287aef438c2a367cfb4b40",
+     "sha256": "467b02e6d897d5871e0ec753016c0b1c87482ae0584ca7b760b9f5a2b435a797"
+    },
+    {
+     "path": "src/model/mjcf/scene.xml",
+     "size": 1178,
+     "git_blob_sha": "4cf5019153b5f950d6ed614aa4a9a224a615b0df",
+     "sha256": "1856b468c4b2bdcfc1b374dbf93c6e0d0cdd7315efc205e239205e2c3a636254"
+    },
+    {
+     "path": "src/model/urdf/robot.urdf",
+     "size": 27460,
+     "git_blob_sha": "a282e2f176468a12a789561606adca17deff6aea",
+     "sha256": "b5d2863ab255b1dbf6908beead7f0177b1935e849294181b5d25a4c606ee9dab"
+    },
+    {
+     "path": "src/moves/__init__.py",
+     "size": 77,
+     "git_blob_sha": "285ee95c8f13cf10c332a670d5f715a704d6c252",
+     "sha256": "3110b923eb8b51107d59137a24f1ad98662e167eb78d9e0422b395c722bfa108"
+    },
+    {
+     "path": "src/moves/move.py",
+     "size": 1504,
+     "git_blob_sha": "5eae7f3eda87e4fbc418e81695b4dd6b8bed461e",
+     "sha256": "3b704d3057d561c85c121ce28ef76fec27c9d9f87d91ae6cb9ad8097fb0c3acc"
+    },
+    {
+     "path": "src/moves/rotate_head.py",
+     "size": 3727,
+     "git_blob_sha": "45949739ce1e5c8d982864c9b1c00f2e6131572b",
+     "sha256": "027831ec4ed15544f22877ea89c0fdfeece6990d2ea55816a405c1b94e709d4e"
+    },
+    {
+     "path": "src/moves/squat.py",
+     "size": 7633,
+     "git_blob_sha": "165236fe6b920e361cb72989c336ff2d1e603ffd",
+     "sha256": "7b5164cb019e36484bc4d9ecedd066e207bbbd3271ae566e9684292f35718702"
+    },
+    {
+     "path": "src/moves/walk.py",
+     "size": 6596,
+     "git_blob_sha": "5c134d5585a4a6e991fd0ec1849604450963db41",
+     "sha256": "c03849c4871ce90957ff0de9d673c3cf3661396a2e1e4c68df9e69f6e750cbd2"
+    },
+    {
+     "path": "src/observer.py",
+     "size": 3720,
+     "git_blob_sha": "17e9f7be2991f76f5a4c1b70989710972ee2e8d7",
+     "sha256": "e9d98708f00f2d14acb26e64eefc0282dcc327b00a780a5f59899ce8faeeb7c2"
+    },
+    {
+     "path": "src/robot_controller.py",
+     "size": 3999,
+     "git_blob_sha": "f1b7a789c783582818fa3f407170482cd9f12a9d",
+     "sha256": "163c11ddd0f21c6530ca56293b1c0a4cab77831d1e3bbf0f220e398497a3829f"
+    },
+    {
+     "path": "src/scheduler.py",
+     "size": 11832,
+     "git_blob_sha": "48ba1a5121bd4b346bc04045357f7356d5c2d72f",
+     "sha256": "3ee1f34a6765640924e713da7c620e2437cf3a54f0e4f0ba893b6b63e1dbbb57"
+    },
+    {
+     "path": "src/sim/__init__.py",
+     "size": 77,
+     "git_blob_sha": "285ee95c8f13cf10c332a670d5f715a704d6c252",
+     "sha256": "3110b923eb8b51107d59137a24f1ad98662e167eb78d9e0422b395c722bfa108"
+    },
+    {
+     "path": "src/sim/mujoco_controller.py",
+     "size": 10964,
+     "git_blob_sha": "086d12a08021c2b138e3e662ea2cc096ef0cbed4",
+     "sha256": "f691f9c3f69dfb180e2b7e5634dc1a58321874ed61f6646a49e7f12532194d3d"
+    },
+    {
+     "path": "src/sim/mujoco_input.py",
+     "size": 5077,
+     "git_blob_sha": "3b4109a9ab2372af56b0a172ff64432ca5c8a965",
+     "sha256": "6a82219320d1e74d63037bf371af89be81e764b1e36e932e10e807559f8ac856"
+    },
+    {
+     "path": "src/sim/placo_controller.py",
+     "size": 4897,
+     "git_blob_sha": "e700d9192aaf82ce0203621098123d0841ed2857",
+     "sha256": "709ab31c55e93ec259bf6843be7b414a6853d6368396f4f35c9e4820164f6147"
+    },
+    {
+     "path": "src/sim/sim_main.py",
+     "size": 2501,
+     "git_blob_sha": "a4f36f4e147f236997e9296da2d5dc76d5ef8d12",
+     "sha256": "feeb4de9bd7238e76303aaa2d415e9c390aa1acc4a2659e30383e748d32f9897"
+    },
+    {
+     "path": "src/sim/viewer_main.py",
+     "size": 1181,
+     "git_blob_sha": "6a67d6d1e0a98fbc79ca6ef5f89ba05915320a41",
+     "sha256": "1f102c3b85af5a09af88e08640f95798f33a5efcc10cb04b9374cde25258b8a7"
+    },
+    {
+     "path": "src/stop.py",
+     "size": 1186,
+     "git_blob_sha": "6c0da4fc3111cdd21d7b43930ae441f136335db4",
+     "sha256": "d538694e824d54c2a3cbe412cd2e166e5d2bb7583023925af51bd3d40529dffd"
+    },
+    {
+     "path": "src/voltage.py",
+     "size": 939,
+     "git_blob_sha": "ca35d485f7f75c1ae7fdb67e915c3908584a7f21",
+     "sha256": "ef6f18e25009ea1276f4dce5ea920b1f2681854baba76c5ae4cbfe8a6ef45da1"
+    },
+    {
+     "path": "systemd/install-gamepad-daemon.sh",
+     "size": 1952,
+     "git_blob_sha": "21dd11bea4bb4fd84e44173e23961a5855d225f9",
+     "sha256": "2302a63800309ecd3dd48ab4bcec04293211d10e243c98261d44f386adbb1696"
+    },
+    {
+     "path": "systemd/microban-gamepad.service",
+     "size": 885,
+     "git_blob_sha": "8701f73bc0d0ad66c51219cfdb7b1d1a5de461f5",
+     "sha256": "cd64d8ae05ad46fc971d401b46e8c676c402bffeff0e0b47231f4b629c05f069"
+    }
+   ],
+   "excluded_from_mirror": []
+  },
+  {
+   "name": "elec_RPI_Robot_HAT",
+   "repo": "pollen-robotics/elec_RPI_Robot_HAT",
+   "commit": "74c56e26fbec7817a674986337ae7bb3b009a394",
+   "url": "https://github.com/pollen-robotics/elec_RPI_Robot_HAT/tree/74c56e26fbec7817a674986337ae7bb3b009a394",
+   "mirror_dir": "source/upstream/elec_RPI_Robot_HAT",
+   "files": [
+    {
+     "path": ".gitignore",
+     "size": 384,
+     "git_blob_sha": "3db9d2b7c80e0d60c0e2751629734e2360c6ebeb",
+     "sha256": "1ebb4e47b52c7654f78c350997aff25f1b58203228d30f7ab403c2c4a2dfdede"
+    },
+    {
+     "path": "LICENSE",
+     "size": 11357,
+     "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+     "path": "README.md",
+     "size": 3681,
+     "git_blob_sha": "c83976fedd3dece9ba4b2a5b7fa78f17f31c740f",
+     "sha256": "97e3560f4ae9bf424bf6c5f8ca9e794c969814775b18db231e2e015b8f8aa4ed"
+    },
+    {
+     "path": "audio.kicad_sch",
+     "size": 454918,
+     "git_blob_sha": "4b647463a52de12401f6dd0d73148d682c4e2704",
+     "sha256": "54152bcbee8bd60e780798b204efbcc3b80340f7923724b67f0b4d6a61bb9eff"
+    },
+    {
+     "path": "docs/img/elec_RPI_Robot_HAT.png",
+     "size": 609395,
+     "git_blob_sha": "987d7e41ea0b30deba0f8d1233653ae2a77509ac",
+     "sha256": "09fb4851b84644df26d13924ed173f7ed163aab8c3f433233ab8758c4153c822"
+    },
+    {
+     "path": "dynamixel.kicad_sch",
+     "size": 374742,
+     "git_blob_sha": "c34d20da86cc289b282b3d3c1790e9bb62d899f5",
+     "sha256": "7904ee6e000ff82001946023e5f1fde4d30d27aa4f7f198e0aa11a337dbc8c42"
+    },
+    {
+     "path": "elec_RPI_Robot_HAT.kicad_pcb",
+     "size": 2167991,
+     "git_blob_sha": "d00bf76fa6bf293bba114261afaa967c958fbf57",
+     "sha256": "2f0bdb3d8bd0ef862219f2978d4c28722892c63b7d88885875a72cfde957da6f"
+    },
+    {
+     "path": "elec_RPI_Robot_HAT.kicad_pro",
+     "size": 22624,
+     "git_blob_sha": "8be921205112493446bebd8e63b1d09aacd3e416",
+     "sha256": "6266d11d415e70716f31a012ff55d30f2c5270c2ab1d4d153aaac9fe7a1d0dde"
+    },
+    {
+     "path": "elec_RPI_Robot_HAT.kicad_sch",
+     "size": 1046678,
+     "git_blob_sha": "19ebe2faeec9f5a4ac3f373cf0af0bb7563f4af4",
+     "sha256": "5c38b454fff02f5ac0f92663924715ed076b57e92b161c57a4fe593459ef3b57"
+    },
+    {
+     "path": "firmware/aic3104-init.sh",
+     "size": 2523,
+     "git_blob_sha": "7ed9a670348da312c25cc749e664d47e013a485e",
+     "sha256": "14f6fd544c69817e17c61a76d781725af57a9573b859ee2f5b8a740b1c45fad9"
+    },
+    {
+     "path": "firmware/config.txt",
+     "size": 1323,
+     "git_blob_sha": "3e309c901670f5f4c571fd0792bb7e92039c199b",
+     "sha256": "ecb26810d1bf8658c69dbfdf28dc27e123040ca34d087601c8085c22c154a04c"
+    },
+    {
+     "path": "firmware/tlv320aic3104.dts",
+     "size": 1638,
+     "git_blob_sha": "3192f237af04b797716951068208f7564f1be9f3",
+     "sha256": "8faaeeb21f2665155c95996a97519eb30017a5f481c844dc2961b4636fa4300e"
+    },
+    {
+     "path": "main.kicad_sch",
+     "size": 241382,
+     "git_blob_sha": "92df54d0910f41c5347898e3d2e9a60bbf6fbe0a",
+     "sha256": "d3110139601f17e1655fe91deec54b69365af532a48cd1456a043d05ff9b9f33"
+    },
+    {
+     "path": "power.kicad_sch",
+     "size": 257950,
+     "git_blob_sha": "bc6af71068a16acef4d18630c0531586a8b8fa03",
+     "sha256": "2c31b6c1ba48ca1a139fed6d23c7b87061f2ddca34b59ac0e69edd8b3950dcbb"
+    },
+    {
+     "path": "production/ASE01187-D1_elec_RPI_Robot_HAT_ASS.pdf",
+     "size": 286326,
+     "git_blob_sha": "cb5961e06bc05512d7e39d63cce9d4e01da4ce32",
+     "sha256": "2d8beffcf0a8eac1f6da2efac504662d22500aaaf32f6ec3623fa916904a92c7"
+    },
+    {
+     "path": "production/ASE01187-D1_elec_RPI_Robot_HAT_BOM.csv",
+     "size": 2447,
+     "git_blob_sha": "655d20c4dfee21479c8c39cab519aa2d7e4142d6",
+     "sha256": "b690d0800a1b6c33ebc3b8ca3fb1824aeb54c26340dff26e0323cba8d3bd2e37"
+    },
+    {
+     "path": "production/ASE01187-D1_elec_RPI_Robot_HAT_POS.csv",
+     "size": 3802,
+     "git_blob_sha": "92d521b59c860223854484eb6932723fe86324fd",
+     "sha256": "8b7659447c3b2cc5829b66b16612d231bad7074860bcb7449a7146b677eb0bf0"
+    },
+    {
+     "path": "production/ASE01187-D1_elec_RPI_Robot_HAT_SCH.pdf",
+     "size": 1621549,
+     "git_blob_sha": "9d2c18bc132382b51a10fe6163d6bf4111555e58",
+     "sha256": "f088eb7ba85911b9c0ac8216a0216c11a33f76897661b752d8338e8d75fd2722"
+    },
+    {
+     "path": "production/ASE01187-D1_elec_RPI_Robot_HAT_STEP.zip",
+     "size": 3513519,
+     "git_blob_sha": "e2a9a84364fbb752320d52cb4378adf3e51dbbe1",
+     "sha256": "5807436cbdc10c3a98ba4d5e7ce677af9e2379b5870c0202db55cf34d62c85f7"
+    },
+    {
+     "path": "production/PCB01186-D1_elec_RPI_Robot_HAT_PCB.pdf",
+     "size": 184114,
+     "git_blob_sha": "5fa53853f0e449a0b254f481d3deb75d8f867da4",
+     "sha256": "f2b20a283244be06755e9df1de63714689a87607e5bccf0daf0bc6920ff3bf0a"
+    },
+    {
+     "path": "production/PCB01186-D1_elec_RPI_Robot_HAT_PCB.zip",
+     "size": 309345,
+     "git_blob_sha": "6b1ba5f2bf70836b78ef2d3ad8772984dbb90d58",
+     "sha256": "f0bf1e38fd5b3e2f1c75833eb1f55bbe52dd41f3569d53a580b18441395a5065"
+    },
+    {
+     "path": "pwr_supply_charge.kicad_sch",
+     "size": 811870,
+     "git_blob_sha": "aa3a77b5e99590d1c3ee3c4ee8ebc8340ba989c4",
+     "sha256": "86f17bf45e8d2e12522b7c84b4fff2c5c352594b9f446d228e6f56baec7723ab"
+    },
+    {
+     "path": "sensors.kicad_sch",
+     "size": 468698,
+     "git_blob_sha": "4fb9053788233f3aa69d89e4aa5913be222aac7c",
+     "sha256": "ab3117e107e2841a420f2e17ddf7417b7e2b175a9d77fd9aec5d5de6a8a1c361"
+    },
+    {
+     "path": "trace_assembly_pages.sh",
+     "size": 491,
+     "git_blob_sha": "1963ce4b6f99f633d786d779b8990f32fc91cc1c",
+     "sha256": "89b27dc20e772fa9c38061d6aa13f3b9d258e56fcdf520050e095dd1d4f93dfa"
+    }
+   ],
+   "excluded_from_mirror": [
+    {
+     "path": "docs/RP-008360-DS-1-raspberry-pi-zero-2-w-reduced-schematics.pdf",
+     "size": 308723,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/eval - PAM8406-User-Guide.pdf",
+     "size": 908973,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/eval - tlv320aic3104 - slau218a.pdf",
+     "size": 3262443,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/hat-plus-specification.pdf",
+     "size": 1210200,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - AP63205.pdf",
+     "size": 1146541,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - CAT24C32 - C233772.pdf",
+     "size": 424811,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - LMA2718 - C7587901.pdf",
+     "size": 730860,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - PAM8406 - C86270.pdf",
+     "size": 1649337,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - SIT3088 - C601076.pdf",
+     "size": 1588444,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - XC6202 - C347373.pdf",
+     "size": 1296020,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - lm5050-1.pdf",
+     "size": 917096,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - lsm6dsv16x.pdf",
+     "size": 5112242,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/part - tlv320aic3104.pdf",
+     "size": 3155375,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "docs/raspberry-pi-zero-2-w-product-brief.pdf",
+     "size": 1597167,
+     "reason": "third-party component datasheets (vendor copyright, not Apache-2.0); see upstream"
+    },
+    {
+     "path": "production/_old/ASE01187-B1_elec_RPI_Robot_HAT_SCH.pdf",
+     "size": 1478760,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/ASE01187-C1_elec_RPI_Robot_HAT_BOM.csv",
+     "size": 2317,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/ASE01187-C1_elec_RPI_Robot_HAT_POS.csv",
+     "size": 4255,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/ASE01187-C1_elec_RPI_Robot_HAT_SCH.pdf",
+     "size": 1527440,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/ASE01187-C1_elec_RPI_Robot_HAT_STEP.zip",
+     "size": 3409647,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/PCB01186-B1_elec_RPI_Robot_HAT_PCB.pdf",
+     "size": 169313,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/PCB01186-C1_elec_RPI_Robot_HAT_PCB.pdf",
+     "size": 169356,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/PCB01186-C1_elec_RPI_Robot_HAT_PCB.zip",
+     "size": 323691,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/elec_RPI_Robot_HAT_A1.zip",
+     "size": 277650,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    },
+    {
+     "path": "production/_old/elec_RPI_Robot_HAT_B1.zip",
+     "size": 323933,
+     "reason": "superseded board revisions A1-C1; D1 is mirrored"
+    }
+   ]
+  }
+ ]
+}
